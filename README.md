@@ -232,7 +232,8 @@ posturesense/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/saniyasayyad45/posturesense.git
+git clone https://github.com/saniyasayyad45/AI-Based-Human-Activity-Recognition.git
+cd AI-Based-Human-Activity-Recognition
 cd posturesense
 ```
 
