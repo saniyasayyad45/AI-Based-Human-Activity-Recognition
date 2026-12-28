@@ -234,7 +234,6 @@ posturesense/
 ```bash
 git clone https://github.com/saniyasayyad45/AI-Based-Human-Activity-Recognition.git
 cd AI-Based-Human-Activity-Recognition
-cd posturesense
 ```
 
 ### 2. Create a virtual environment
