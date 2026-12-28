@@ -1,0 +1,11 @@
+Feature,Importance
+tGravityAccMag-Energy-1        ,0.1425534
+tBodyAccMag-Energy-1           ,0.08490604
+fBodyAccJerkMag-Max-1          ,0.055835586
+fBodyGyro-BandsEnergyOld-13    ,0.041712787
+tGravityAcc-Mean-1             ,0.03214755
+tGravityAcc-Max-1              ,0.025167726
+fBodyAccJerk-BandsEnergyOld-1  ,0.023858575
+fBodyGyro-Mad-1                ,0.022162251
+fBodyAccMag-STD-1              ,0.020532908
+tBodyAcc-Max-1                 ,0.01946291
